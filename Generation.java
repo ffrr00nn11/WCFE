@@ -70,8 +70,6 @@ System.out.println("\n Thank you for using the program :) Goodbye!\n");
 }
 } while (repeat.equalsIgnoreCase("Y"));
 
-System.out.println("\n Thank you for using the program :) Goodbye!\n");
-
 System.out.println("^_^");
         }
     }
